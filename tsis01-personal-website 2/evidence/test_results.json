@@ -1,0 +1,138 @@
+{
+  "base": "http://127.0.0.1:8765/",
+  "results": [
+    {
+      "id": "T-01",
+      "name": "All main pages load (200) with exactly one h1",
+      "ac": "AC-01",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "T-02",
+      "name": "Main navigation reaches every page, current page marked",
+      "ac": "AC-01",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "T-03",
+      "name": "Language switch (kk/ru/en) on every page updates text, html lang and title",
+      "ac": "AC-02",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "T-04",
+      "name": "Chosen language persists between pages and after reload",
+      "ac": "AC-03",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "T-05",
+      "name": "Translation completeness: same keys in kk/ru/en, none empty, none missing",
+      "ac": "AC-04",
+      "result": "PASS",
+      "detail": "missing=[] empty=[]"
+    },
+    {
+      "id": "T-06",
+      "name": "UTF-8 declared, Kazakh letters (ә ғ қ ң ө ұ ү һ і) display",
+      "ac": "AC-05",
+      "result": "PASS",
+      "detail": "charset=UTF-8"
+    },
+    {
+      "id": "T-07",
+      "name": "Mobile 390px: no horizontal scroll; hamburger menu opens",
+      "ac": "AC-06",
+      "result": "PASS",
+      "detail": "overflow=[]"
+    },
+    {
+      "id": "T-08",
+      "name": "External links use target=_blank with rel=noopener",
+      "ac": "AC-07",
+      "result": "PASS",
+      "detail": "3 links"
+    },
+    {
+      "id": "T-09",
+      "name": "All internal links and assets (CSS, JS, icon) resolve",
+      "ac": "AC-07",
+      "result": "PASS",
+      "detail": "broken=[]"
+    },
+    {
+      "id": "T-10",
+      "name": "Form shows localized validation errors and marks invalid fields",
+      "ac": "AC-08",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "T-11",
+      "name": "Valid form input handled gracefully (status message, no crash)",
+      "ac": "AC-08",
+      "result": "PASS",
+      "detail": "Email is not available yet — please contact me via GitHub."
+    },
+    {
+      "id": "T-12",
+      "name": "Accessibility basics: skip link first in tab order, labels, landmarks, alt text",
+      "ac": "AC-09",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "T-13",
+      "name": "Unknown URL returns 404 (custom 404.html on Apache/InfinityFree)",
+      "ac": "AC-10",
+      "result": "PASS",
+      "detail": "status=404 (local python server shows default 404 page; custom page verified on host)"
+    },
+    {
+      "id": "T-14",
+      "name": "No JavaScript errors or missing-key warnings in console",
+      "ac": "AC-04",
+      "result": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "T-15",
+      "name": "Privacy: no phone numbers or student ID in page content",
+      "ac": "AC-11",
+      "result": "PASS",
+      "detail": "[]"
+    },
+    {
+      "id": "T-16",
+      "name": "Performance: whole site under 200 KB, no external requests",
+      "ac": "AC-12",
+      "result": "PASS",
+      "detail": "64049 bytes"
+    },
+    {
+      "id": "T-17",
+      "name": "Without JavaScript all content is visible (Kazakh default text)",
+      "ac": "AC-10",
+      "result": "PASS",
+      "detail": "opacity=1"
+    },
+    {
+      "id": "T-18",
+      "name": "Mobile without JavaScript: navigation links still reachable",
+      "ac": "AC-06",
+      "result": "PASS",
+      "detail": ""
+    },
+    {
+      "id": "T-19",
+      "name": "Rebuilding pages with tools/build.py produces no diff",
+      "ac": "AC-04",
+      "result": "PASS",
+      "detail": ""
+    }
+  ]
+}

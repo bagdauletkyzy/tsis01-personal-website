@@ -1,0 +1,10 @@
+flowchart TD
+  H["Home / Басты бет<br/>index.html"] --> E["Education / Білім<br/>education.html"]
+  H --> P["Projects / Жобалар<br/>projects.html"]
+  H --> A["About me / Мен туралы<br/>about.html"]
+  H --> C["Contact / Байланыс<br/>contact.html"]
+  C --> F["Contact form<br/>mailto + validation"]
+  C --> PS["Privacy statement"]
+  P --> GH["GitHub (external)"]
+  X["404.html"] -.-> H
+  L(("Language switch<br/>KZ | RU | EN<br/>on every page")) -.-> H & E & P & A & C

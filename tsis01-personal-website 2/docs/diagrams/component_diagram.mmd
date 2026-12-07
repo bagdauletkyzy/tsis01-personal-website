@@ -1,0 +1,46 @@
+classDiagram
+  direction LR
+  class HTMLPage {
+    +data-page : string
+    +header / nav / main / footer
+    +[data-i18n] elements
+  }
+  class I18N {
+    <<js/i18n.js>>
+    +kk : Map~key,text~
+    +ru : Map~key,text~
+    +en : Map~key,text~
+  }
+  class Main {
+    <<js/main.js>>
+    -LANGS = kk, ru, en
+    -CONTACT_EMAIL : string
+    +pickLang() string
+    +apply(lang)
+    +initMenu()
+    +initForm()
+    +initReveal()
+  }
+  class StyleCSS {
+    <<css/style.css>>
+    +CSS variables, dark mode
+    +mobile breakpoint 760px
+  }
+  class BuildPy {
+    <<tools/build.py>>
+    +layout(page, body) html
+    +fill(kk defaults)
+  }
+  class Htaccess {
+    <<.htaccess>>
+    +HTTPS redirect
+    +UTF-8, 404, security headers
+  }
+  BuildPy ..> HTMLPage : generates
+  BuildPy ..> I18N : reads default text
+  HTMLPage --> Main : loads (defer)
+  HTMLPage --> I18N : loads (defer)
+  HTMLPage --> StyleCSS : links
+  Main --> I18N : translates with
+  Main --> localStorage : saves language
+  Htaccess ..> HTMLPage : served by Apache

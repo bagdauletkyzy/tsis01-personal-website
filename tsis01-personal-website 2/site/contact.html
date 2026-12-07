@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Байланыс — Ақбота Бағдаулетқызы</title>
+  <meta name="description" content="Ақбота Бағдаулетқызымен қалай байланысуға болады.">
+  <meta name="author" content="Akbota Bagdauletkyzy">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/i18n.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="contact">
+  <a class="skip-link" href="#main" data-i18n="skip">Негізгі мазмұнға өту</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" data-internal href="index.html">Akbota<span>.</span></a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-i18n="nav.menu">Мәзір</button>
+      <nav id="site-nav" data-i18n-aria="nav.menu" aria-label="Menu">
+        <ul>
+        <li><a data-internal href="index.html" data-i18n="nav.home">Басты бет</a></li>
+        <li><a data-internal href="education.html" data-i18n="nav.education">Білім</a></li>
+        <li><a data-internal href="projects.html" data-i18n="nav.projects">Жобалар</a></li>
+        <li><a data-internal href="about.html" data-i18n="nav.about">Мен туралы</a></li>
+        <li><a data-internal href="contact.html" aria-current="page" data-i18n="nav.contact">Байланыс</a></li>
+        </ul>
+      </nav>
+      <div class="lang-switch" role="group" data-i18n-aria="lang.label" aria-label="Language">
+        <button type="button" data-lang="kk" lang="kk" aria-pressed="false" aria-label="Қазақша" title="Қазақша">KZ</button>
+        <button type="button" data-lang="ru" lang="ru" aria-pressed="false" aria-label="Русский" title="Русский">RU</button>
+        <button type="button" data-lang="en" lang="en" aria-pressed="false" aria-label="English" title="English">EN</button>
+      </div>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+
+    <h1 data-i18n="contact.h1">Байланыс</h1>
+    <p class="lead" data-i18n="contact.p">Менімен GitHub арқылы байланысқан дұрыс. Сондай-ақ төмендегі форма арқылы хат дайындауға болады — ол сіздің пошта қосымшаңызды ашады; серверге ештеңе жіберілмейді.</p>
+    <p><a href="https://github.com/bagdauletkyzy" target="_blank" rel="noopener noreferrer"><span data-i18n="contact.gh">Менің GitHub профилім</span> <span class="sr-note" data-i18n="proj.newtab">(жаңа қойындыда ашылады)</span></a></p>
+    <section aria-labelledby="form-h">
+      <h2 id="form-h" data-i18n="contact.form.h">Хабарлама жазу</h2>
+      <form id="contact-form" novalidate>
+        <div><label for="name" data-i18n="contact.name">Атыңыз</label>
+          <input id="name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="name-error">
+          <p class="field-error" id="name-error" aria-live="polite"></p></div>
+        <div><label for="email" data-i18n="contact.email">Email-іңіз</label>
+          <input id="email" name="email" type="email" autocomplete="email" maxlength="120" required aria-describedby="email-error">
+          <p class="field-error" id="email-error" aria-live="polite"></p></div>
+        <div><label for="message" data-i18n="contact.msg">Хабарлама</label>
+          <textarea id="message" name="message" rows="5" maxlength="2000" required aria-describedby="message-error"></textarea>
+          <p class="field-error" id="message-error" aria-live="polite"></p></div>
+        <button class="submit" type="submit" data-i18n="contact.send">Хат дайындау</button>
+        <p id="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+    <section aria-labelledby="priv-h">
+      <h2 id="priv-h" data-i18n="contact.privacy.h">Құпиялылық туралы мәлімдеме</h2>
+      <p data-i18n="contact.privacy.p">Сайт cookie, аналитика немесе дерекқор қолданбайды. Форма деректері браузеріңізде қалады және тек сіздің пошта қосымшаңызға беріледі. Мен телефон нөмірімді, мекенжайымды, бағаларымды және құжаттарымды жарияламаймын.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div>
+      <p data-i18n="footer.text">© 2026 Ақбота Бағдаулетқызы · Software Engineering TSIS #01 үшін жасалған, ҚБТУ</p>
+      <p data-i18n="footer.privacy">Сайт cookie қолданбайды, браузерде тек таңдалған тіл сақталады.</p>
+    </div>
+  </footer>
+</body>
+</html>

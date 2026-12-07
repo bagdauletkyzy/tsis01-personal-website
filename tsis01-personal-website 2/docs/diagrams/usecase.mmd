@@ -1,0 +1,15 @@
+flowchart LR
+  V(["Visitor<br/>(teacher, recruiter, classmate)"])
+  O(["Owner<br/>(Akbota)"])
+  subgraph Website
+    U1["UC-01 Read introduction"]
+    U2["UC-02 Switch language KZ/RU/EN"]
+    U3["UC-03 View education & subjects"]
+    U4["UC-04 View projects & GitHub"]
+    U5["UC-05 Read hobbies, achievements, plans"]
+    U6["UC-06 Prepare contact message"]
+    U7["UC-07 Update content & deploy"]
+  end
+  V --- U1 & U2 & U3 & U4 & U5 & U6
+  O --- U7
+  U6 -. includes .-> V8["Validate input"]
